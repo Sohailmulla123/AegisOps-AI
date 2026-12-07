@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --bg-primary: #F5EFE6;
+  --bg-secondary: #EAE0D2;
+  --bg-card: #FFFDF9;
+  --brown-primary: #4A3028;
+  --brown-dark: #2C1E1A;
+  --brown-secondary: #765545;
+  --taupe-muted: #A58D79;
+  --border-warm: #DED0C0;
+  --text-primary: #30231F;
+  --text-secondary: #806F63;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Custom subtle scrollbars matching warm brown & cream */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+::-webkit-scrollbar-track {
+  background: #EAE0D2;
+}
+::-webkit-scrollbar-thumb {
+  background: #C4B19E;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #A58D79;
+}
